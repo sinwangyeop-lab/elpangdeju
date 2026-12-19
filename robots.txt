@@ -1,4 +1,55 @@
+# 엘팡드주 (EL PAN DE JU) · 울산 남구 야음동 빵집
+# 모든 검색엔진과 AI 검색 봇의 방문·인용을 허용합니다.
+
 User-agent: *
+Allow: /
+
+# OpenAI (ChatGPT 검색·GPT)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic (Claude)
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+# Google (AI Overviews·Gemini)
+User-agent: Google-Extended
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Microsoft (Bing · Copilot)
+User-agent: Bingbot
+Allow: /
+
+# Apple · Meta · 기타 AI 봇
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: Amazonbot
 Allow: /
 
 Sitemap: https://sinwangyeop-lab.github.io/elpangdeju/sitemap.xml
