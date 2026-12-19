@@ -6,12 +6,18 @@
 <title>엘팡드주 | 울산 빵 맛집 · 야음동 베이커리 — 대왕암빵·소금빵·사과빵·주버거·딸기 머랭롤</title>
 <meta name="description" content="울산 남구 야음동 빵집 엘팡드주. 매일 08:00~20:00 영업하고 전용주차 13대가 무료입니다. 소금빵 2,900원 · 대왕암빵 2,400원 · 버터떡 2,400원 · 주버거 4,900원 · 식빵 6,700원 · 사과빵 · 겨울 한정 딸기 티라미수 머랭롤 9,500원.">
 <link rel="canonical" href="https://sinwangyeop-lab.github.io/elpangdeju/">
+<meta name="theme-color" content="#fbf6ee">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b8743a'/%3E%3Ccircle cx='32' cy='34' r='16' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="images/sourdough.jpg" fetchpriority="high">
 <meta property="og:type" content="website">
 <meta property="og:title" content="엘팡드주 | 울산 빵 맛집 · 야음동 베이커리">
 <meta property="og:description" content="울산 남구 야음동 빵집 엘팡드주. 매일 08:00~20:00 영업하고 전용주차 13대가 무료입니다. 소금빵 2,900원 · 대왕암빵 2,400원 · 버터떡 2,400원 · 주버거 4,900원 · 식빵 6,700원 · 사과빵 · 겨울 한정 딸기 티라미수 머랭롤 9,500원.">
 <meta property="og:image" content="https://sinwangyeop-lab.github.io/elpangdeju/images/sourdough.jpg">
 <meta property="og:url" content="https://sinwangyeop-lab.github.io/elpangdeju/">
 <meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="엘팡드주">
+<meta property="og:image:alt" content="엘팡드주에서 매일 굽는 사워도우 빵">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -24,6 +30,9 @@
     "https://sinwangyeop-lab.github.io/elpangdeju/images/jubuger.jpg"
   ],
   "url": "https://sinwangyeop-lab.github.io/elpangdeju/",
+  "hasMap": "https://naver.me/5L7UrUNV",
+  "slogan": "울산에 하나쯤은 있었으면 하는 빵집",
+  "publicAccess": true,
   "telephone": "+82-52-227-0145",
   "priceRange": "₩2,400~₩9,500",
   "currenciesAccepted": "KRW",
@@ -107,6 +116,21 @@
       "@type": "Question",
       "name": "단체 이용이나 예약, 포장, 배달이 되나요?",
       "acceptedAnswer": {"@type":"Answer","text":"단체 이용과 예약, 포장, 배달 모두 가능합니다. 10명 이상 단체는 미리 전화로 알려 주세요."}
+    },
+    {
+      "@type": "Question",
+      "name": "대표 메뉴는 뭐가 인기 있나요?",
+      "acceptedAnswer": {"@type":"Answer","text":"매장 판매 기준으로 가장 많이 팔린 빵은 소금빵(2,900원)이고 매출 1위는 사과빵입니다. 주버거 4,900원, 버터떡 2,400원, 대왕암빵 2,400원, 식빵 6,700원, 겨울 한정 딸기 티라미수 머랭롤 9,500원도 많이 찾습니다."}
+    },
+    {
+      "@type": "Question",
+      "name": "딸기 티라미수 머랭롤은 어떤 빵이고 언제까지 팔아요?",
+      "acceptedAnswer": {"@type":"Answer","text":"겨울 한정으로 바삭하게 구운 머랭 시트에 마스카포네 크림과 통딸기, 냉침 원두 가나슈를 올린 머랭롤(9,500원)입니다. 하루 한정 수량이라 오전 방문을 권합니다."}
+    },
+    {
+      "@type": "Question",
+      "name": "아이와 함께 가도 되나요?",
+      "acceptedAnswer": {"@type":"Answer","text":"네. 유아의자와 남·녀 구분 화장실이 있고 무선 인터넷을 쓸 수 있습니다."}
     }
   ]
 }
@@ -162,22 +186,65 @@
   nav.side { position:sticky; top:0; z-index:10; display:flex; gap:6px; overflow-x:auto; padding:10px 14px; background:rgba(251,246,238,.95); backdrop-filter:blur(6px); border-bottom:1px solid var(--line); }
   nav.side a { flex:none; padding:7px 14px; border-radius:20px; color:var(--ink); text-decoration:none; font-size:.92rem; font-weight:600; border:1px solid var(--line); background:#fff; }
   nav.side a:hover { color:var(--accent); border-color:var(--accent); }
-  @media (min-width:1200px){
-    nav.side { position:fixed; left:28px; top:50%; transform:translateY(-50%); flex-direction:column; width:170px; padding:14px; border:1px solid var(--line); border-radius:14px; background:#fff; }
-    nav.side a { border:0; border-radius:8px; }
+  @media (min-width:1400px){
+    nav.side { position:fixed; left:28px; top:50%; transform:translateY(-50%); flex-direction:column; width:186px; padding:14px; border:1px solid var(--line); border-radius:14px; background:#fff; }
+    nav.side a { border:0; border-radius:8px; white-space:nowrap; }
     section, .story { scroll-margin-top:24px; }
   }
   @media (min-width:700px){ .hero h1{font-size:3.6rem;} }
+
+  /* 2026-12-19 전환 개선: 첫 화면 버튼과 안내, 리뷰, 모바일 하단 바로가기 */
+  .hero .txt { padding-bottom:26px; }
+  .hero-info { margin:10px 0 0; font-size:.95rem; font-weight:600; word-break:keep-all; }
+  .hero-info a { color:#fff; }
+  .hero-cta { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 10px; }
+  .hero-cta .btn { padding:10px 16px; border-radius:28px; font-size:.93rem; text-decoration:none; }
+  .hero-cta .btn.light { background:rgba(255,255,255,.94); color:var(--ink); }
+  .hero-trust { margin:0; font-size:.82rem; opacity:.88; word-break:keep-all; }
+  .facts { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; padding:26px 0 0; }
+  .fact { background:#fff; border:1px solid var(--line); border-radius:12px; padding:12px 14px; }
+  .fact span { display:block; font-size:.78rem; color:var(--sub); }
+  .fact strong { font-size:.98rem; }
+  .fact a { color:var(--ink); text-decoration:none; }
+  .ratings { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:12px; }
+  .rating { display:block; background:#fff; border:1px solid var(--line); border-radius:14px; padding:16px 18px; text-decoration:none; color:var(--ink); }
+  .rating strong { display:block; font-size:1.7rem; color:var(--accent); line-height:1.2; }
+  .rating span { display:block; font-weight:700; }
+  .rating em { display:block; font-style:normal; color:var(--sub); font-size:.88rem; }
+  .tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+  .tags span { background:#fff; border:1px solid var(--line); border-radius:20px; padding:5px 14px; font-size:.9rem; font-weight:600; }
+  .ctabox { margin-top:22px; background:#fff; border:1px solid var(--line); border-left:6px solid var(--accent); border-radius:14px; padding:18px 22px; }
+  .ctabox h3 { margin:0 0 4px; font-size:1.2rem; }
+  .ctabox p { margin:0 0 12px; color:var(--sub); }
+  nav.quick { display:none; }
+  @media (max-width:899px){
+    body { padding-bottom:70px; }
+    .hero h1 { font-size:2.4rem; }
+    .hero p { font-size:.98rem; }
+    .facts { grid-template-columns:repeat(2,1fr); }
+    .hero-trust { font-size:.78rem; }
+    nav.quick { display:flex; position:fixed; left:0; right:0; bottom:0; z-index:30; gap:6px; background:#fff; border-top:1px solid var(--line); box-shadow:0 -4px 18px rgba(60,40,20,.10); padding:6px 8px calc(6px + env(safe-area-inset-bottom, 0px)); }
+    nav.quick a { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; padding:7px 0; border-radius:12px; color:var(--ink); text-decoration:none; font-size:.82rem; font-weight:700; }
+    nav.quick a.primary { background:var(--accent); color:#fff; }
+    nav.quick svg { width:20px; height:20px; stroke:currentColor; fill:none; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+  }
 </style>
 </head>
 <body>
 
 <header class="hero">
-  <img src="images/sourdough.jpg" alt="엘팡드주에서 매일 굽는 사워도우 빵" style="object-position:50% 40%">
+  <img src="images/sourdough.jpg" alt="엘팡드주에서 매일 굽는 사워도우 빵" style="object-position:50% 40%" fetchpriority="high">
   <div class="txt">
-    <small>EL PAN DE JU · 울산 남구 야음동</small>
+    <small>EL PAN DE JU · 울산 남구 야음동 빵집</small>
     <h1>엘팡드주</h1>
-    <p>울산에 하나쯤은 있었으면 하는 빵집. 제빵사가 매일 직접 굽는 주버거, 버터떡, 식빵, 소금빵.</p>
+    <p>울산에 하나쯤은 있었으면 하는 빵집. 매일 아침 8시 문을 열고 제빵사가 직접 굽습니다.</p>
+    <p class="hero-info"><span id="open-state">매일 08:00 – 20:00</span> · 전용주차 13대 · <a href="tel:0522270145">052-227-0145</a></p>
+    <div class="hero-cta">
+      <a class="btn" href="tel:0522270145">전화 주문·예약</a>
+      <a class="btn light" href="https://naver.me/5L7UrUNV" target="_blank" rel="noopener">길찾기</a>
+      <a class="btn light" href="#menu">메뉴 보기</a>
+    </div>
+    <p class="hero-trust">네이버 플레이스 4.83 · 리뷰 6,600여 개 · 카카오맵 4.7 · 구글 지도 4.9</p>
   </div>
 </header>
 
@@ -185,12 +252,20 @@
   <a href="#menu">대표 메뉴</a>
   <a href="#winter">겨울 한정</a>
   <a href="#breads">샌드위치와 빵</a>
+  <a href="#reviews">고객 리뷰</a>
   <a href="#story">우리 가게 이야기</a>
   <a href="#visit">오시는 길</a>
   <a href="#faq">자주 묻는 질문</a>
 </nav>
 
 <main class="wrap">
+
+<section class="facts" aria-label="한눈에 보기">
+  <div class="fact"><span>영업시간</span><strong>매일 08:00 – 20:00</strong></div>
+  <div class="fact"><span>주차</span><strong>전용주차 13대 무료</strong></div>
+  <div class="fact"><span>주소</span><strong>울산 남구 야음로 15 1층</strong></div>
+  <div class="fact"><span>전화</span><strong><a href="tel:0522270145">052-227-0145</a></strong></div>
+</section>
 
 <section id="menu">
   <h2>대표 메뉴</h2>
@@ -276,7 +351,19 @@
   </div>
 </div>
 
-<main class="wrap">
+<div class="wrap">
+<section id="reviews">
+  <h2>고객 리뷰 · 평점</h2>
+  <p class="lead">2026년 12월 19일 확인 기준입니다. 카드를 누르면 해당 지도·플레이스 리뷰로 이동합니다.</p>
+  <div class="ratings">
+    <a class="rating" href="https://naver.me/5L7UrUNV" target="_blank" rel="noopener"><strong>4.83</strong><span>네이버 플레이스</span><em>리뷰 6,600여 개</em></a>
+    <a class="rating" href="https://place.map.kakao.com/1263415744" target="_blank" rel="noopener"><strong>4.7</strong><span>카카오맵</span><em>후기 111</em></a>
+    <a class="rating" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%97%98%ED%8C%A1%EB%93%9C%EC%A3%BC" target="_blank" rel="noopener"><strong>4.9</strong><span>구글 지도</span><em>리뷰 105</em></a>
+  </div>
+  <p class="lead" style="margin:18px 0 0">네이버 리뷰에서 가장 많이 나온 말은 “빵이 맛있어요”예요. “특별한 메뉴가 있어요” · “커피가 맛있어요” · “인테리어가 멋져요” · “친절해요”도 함께 나왔습니다.</p>
+  <div class="tags"><span>#빵이 맛있어요</span><span>#특별한 메뉴</span><span>#커피가 맛있어요</span><span>#인테리어가 멋져요</span><span>#친절해요</span></div>
+</section>
+
 <section id="visit">
   <h2>오시는 길 · 매장 안내</h2>
   <p class="lead">울산 여행 빵지순례로 들르기 좋은 야음동 베이커리입니다. 차로 대왕암공원·주전 몽돌해변 쪽 바다 코스와 이어집니다.</p>
@@ -291,8 +378,13 @@
       <dt>이용</dt><dd>단체 이용 · 예약 · 포장 · 배달 가능</dd>
     </dl>
   </div>
+  <div class="ctabox">
+    <h3>단체·예약 문의</h3>
+    <p>10명 이상 단체는 미리 전화 주시면 자리를 잡아 둡니다. 예약·포장·단체 문의는 매장 전화로 받습니다.</p>
+    <a class="btn" href="tel:0522270145">전화하기 052-227-0145</a>
+  </div>
   <div class="btns">
-    <a class="btn" href="https://naver.me/5L7UrUNV">네이버 플레이스</a>
+    <a class="btn alt" href="https://naver.me/5L7UrUNV" target="_blank" rel="noopener">네이버 플레이스</a>
     <a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%97%98%ED%8C%A1%EB%93%9C%EC%A3%BC">구글 지도</a>
     <a class="btn alt" href="https://map.kakao.com/link/search/%EC%97%98%ED%8C%A1%EB%93%9C%EC%A3%BC">카카오맵</a>
     <a class="btn alt" href="https://www.instagram.com/eauble_">인스타그램</a>
@@ -322,9 +414,41 @@
     <summary>단체 이용이나 예약, 포장, 배달이 되나요?</summary>
     <p>단체 이용과 예약, 포장, 배달 모두 가능합니다. 10명 이상 단체는 미리 전화로 알려 주세요.</p>
   </details>
+  <details>
+    <summary>대표 메뉴는 뭐가 인기 있나요?</summary>
+    <p>매장 판매 기준으로 가장 많이 팔린 빵은 소금빵(2,900원)이고 매출 1위는 사과빵입니다. 주버거 4,900원, 버터떡 2,400원, 대왕암빵 2,400원, 식빵 6,700원, 겨울 한정 딸기 티라미수 머랭롤 9,500원도 많이 찾습니다.</p>
+  </details>
+  <details>
+    <summary>딸기 티라미수 머랭롤은 어떤 빵이고 언제까지 팔아요?</summary>
+    <p>겨울 한정으로 바삭하게 구운 머랭 시트에 마스카포네 크림과 통딸기, 냉침 원두 가나슈를 올린 머랭롤(9,500원)입니다. 하루 한정 수량이라 오전 방문을 권합니다.</p>
+  </details>
+  <details>
+    <summary>아이와 함께 가도 되나요?</summary>
+    <p>네. 유아의자와 남·녀 구분 화장실이 있고 무선 인터넷을 쓸 수 있습니다.</p>
+  </details>
 </section>
-</main>
+</div>
 
 <footer>© 엘팡드주 · 울산 남구 야음로 15 1층 · 매일 08:00-20:00 · 052-227-0145</footer>
+
+<nav class="quick" aria-label="바로가기">
+  <a class="primary" href="tel:0522270145"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>전화</a>
+  <a href="https://naver.me/5L7UrUNV" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>길찾기</a>
+  <a href="#menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>메뉴</a>
+</nav>
+<script>
+(function () {
+  var el = document.getElementById('open-state');
+  if (!el) return;
+  var parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Seoul', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date());
+  var h = 0, m = 0;
+  parts.forEach(function (p) { if (p.type === 'hour') h = +p.value; if (p.type === 'minute') m = +p.value; });
+  if (h === 24) h = 0;
+  var t = h * 60 + m;
+  if (t >= 480 && t < 1200) el.textContent = '지금 영업 중 · 20:00 마감';
+  else if (t < 480) el.textContent = '오늘 08:00 오픈';
+  else el.textContent = '영업 마감 · 내일 08:00 오픈';
+})();
+</script>
 </body>
 </html>
