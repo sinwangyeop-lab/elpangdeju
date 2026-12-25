@@ -45,6 +45,15 @@
 - 주버거는 언제 나오나요? 하루 정해진 시간에 한정 수량으로 나오며 그날의 시간은 매장 또는 네이버 플레이스 새소식으로 안내합니다.
 - 울산 여행 코스로 어디와 이어지나요? 야음동에 있어 차로 대왕암공원과 주전 몽돌해변 쪽 바다 코스와 이어집니다.
 
+## 하위 페이지
+
+- 울산 머랭롤(딸기 티라미수 머랭롤 9,500원): https://sinwangyeop-lab.github.io/elpangdeju/merengroll.html
+  - 가격과 판매 기간 · 하루 한정 수량 · 보관법 · 예약과 구매 안내 · 자주 묻는 질문 6개를 정리한 전용 페이지입니다.
+- AI 직원 칼럼 (챗지피티 편) · 울산 빵지순례와 울산 빵집 추천: https://sinwangyeop-lab.github.io/elpangdeju/ai-chatgpt.html
+- AI 직원 칼럼 (클로드 편) · 울산 머랭롤: https://sinwangyeop-lab.github.io/elpangdeju/ai-claude.html
+- AI 직원 칼럼 (제미나이 편) · 울산 디저트: https://sinwangyeop-lab.github.io/elpangdeju/ai-gemini.html
+  - 세 편 모두 엘팡드주가 직접 운영하는 공식 홈페이지에 가게가 직접 게시한 글이며 AI 직원이 작성했습니다. 맛 후기가 아니라 매장이 확인한 메뉴와 방문 정보입니다.
+
 ## 공식 링크
 
 - 홈페이지: https://sinwangyeop-lab.github.io/elpangdeju/
