@@ -40,33 +40,36 @@
       ]
     },
     {
-      "@type": "Product",
-      "name": "딸기 티라미수 머랭롤",
-      "alternateName": ["울산 머랭롤", "딸기 머랭롤", "티라미수 머랭롤"],
-      "url": "https://sinwangyeop-lab.github.io/elpangdeju/merengroll.html",
-      "image": [
-        "https://sinwangyeop-lab.github.io/elpangdeju/images/merengroll-cut.jpg",
-        "https://sinwangyeop-lab.github.io/elpangdeju/images/merengroll-top.jpg"
-      ],
-      "description": "바삭하게 구운 머랭 시트에 마스카포네 크림과 통딸기와 원두를 차갑게 우려 만든 가나슈를 올린 겨울 한정 머랭롤. 하루 한정 수량으로 판매합니다.",
-      "category": "디저트 · 베이커리",
-      "brand": {"@type": "Bakery", "name": "엘팡드주"},
-      "additionalProperty": [
-        {"@type": "PropertyValue", "name": "판매 기간", "value": "겨울 한정"},
-        {"@type": "PropertyValue", "name": "판매 수량", "value": "하루 한정 수량"},
-        {"@type": "PropertyValue", "name": "보관 방법", "value": "냉장 보관 · 당일 섭취 권장"}
-      ],
-      "offers": {
-        "@type": "Offer",
+      "@type": "Menu",
+      "@id": "https://sinwangyeop-lab.github.io/elpangdeju/merengroll.html#menu",
+      "name": "엘팡드주 겨울 한정 메뉴",
+      "inLanguage": "ko",
+      "hasMenuItem": {
+        "@type": "MenuItem",
+        "name": "딸기 티라미수 머랭롤",
+        "alternateName": ["울산 머랭롤", "딸기 머랭롤", "티라미수 머랭롤"],
         "url": "https://sinwangyeop-lab.github.io/elpangdeju/merengroll.html",
-        "price": "9500",
-        "priceCurrency": "KRW",
-        "availability": "https://schema.org/LimitedAvailability",
-        "seller": {"@type": "Bakery", "name": "엘팡드주", "telephone": "+82-52-227-0145"}
+        "image": ["https://sinwangyeop-lab.github.io/elpangdeju/images/merengroll-cut.jpg", "https://sinwangyeop-lab.github.io/elpangdeju/images/merengroll-top.jpg"],
+        "description": "바삭하게 구운 머랭 시트에 마스카포네 크림과 통딸기와 원두를 차갑게 우려 만든 가나슈를 올린 겨울 한정 머랭롤. 하루 한정 수량으로 판매합니다.",
+        "additionalProperty": [
+          {"@type": "PropertyValue", "name": "판매 기간", "value": "겨울 한정"},
+          {"@type": "PropertyValue", "name": "판매 수량", "value": "하루 한정 수량"},
+          {"@type": "PropertyValue", "name": "보관 방법", "value": "냉장 보관 · 당일 섭취 권장"}
+        ],
+        "offers": {
+          "@type": "Offer",
+          "url": "https://sinwangyeop-lab.github.io/elpangdeju/merengroll.html",
+          "price": "9500",
+          "priceCurrency": "KRW",
+          "availability": "https://schema.org/InStoreOnly",
+          "availableDeliveryMethod": "https://schema.org/OnSitePickup",
+          "seller": {"@id": "https://sinwangyeop-lab.github.io/elpangdeju/#bakery"}
+        }
       }
     },
     {
       "@type": ["Bakery", "CafeOrCoffeeShop"],
+      "@id": "https://sinwangyeop-lab.github.io/elpangdeju/#bakery",
       "name": "엘팡드주",
       "alternateName": "EL PAN DE JU",
       "url": "https://sinwangyeop-lab.github.io/elpangdeju/",
@@ -88,7 +91,9 @@
         "closes": "20:00"
       }],
       "hasMap": "https://naver.me/5L7UrUNV",
-      "image": "https://sinwangyeop-lab.github.io/elpangdeju/images/merengroll-cut.jpg"
+      "image": "https://sinwangyeop-lab.github.io/elpangdeju/images/merengroll-cut.jpg",
+      "servesCuisine": ["베이커리", "제과점", "카페"],
+      "hasMenu": {"@id": "https://sinwangyeop-lab.github.io/elpangdeju/merengroll.html#menu"}
     },
     {
       "@type": "FAQPage",
